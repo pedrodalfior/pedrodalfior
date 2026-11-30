@@ -2,9 +2,20 @@
 ###
 
 <p align="left">
-  💼 <b>Analista de Sistemas</b> na Log, Lab. | Requisitos, Processos (BPMN/Camunda) e Sustentação<br>
-  🌱 <b>Atualmente:</b> SIGA, da SEMA-MT (Secretaria de Estado de Meio Ambiente de Mato Grosso): gestão de cobrança e arrecadação, responsabilização, autuação e geoportal. Conduzo o novo módulo <b>TFA/MT</b> (Taxa de Fiscalização Ambiental).<br>
-  🗂️ <b>Já passei por:</b> e-SEIAF, da SEAF-MT (Secretaria de Estado de Agricultura Familiar), sistema com os dados da agricultura familiar do Estado · SIRS, da FUNAC (Fundação Nova Chance), sistema de reintegração social de egressos do sistema prisional<br>
+  💼 <b>Analista de Sistemas</b> na Log, Lab. · Requisitos, processos (BPMN/Camunda) e sustentação
+</p>
+
+<p align="left">
+  📍 <b>Atualmente</b><br>
+  &nbsp;&nbsp;• <b>SIGA</b> · SEMA-MT (Secretaria de Estado de Meio Ambiente de Mato Grosso)<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;Atuação nos módulos de Cobrança e Arrecadação, Responsabilização, Autuação e Geoportal<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;Responsável pela condução do novo módulo <b>TFA/MT</b> (Taxa de Fiscalização Ambiental)
+</p>
+
+<p align="left">
+  🗂️ <b>Projetos anteriores</b><br>
+  &nbsp;&nbsp;• <b>e-SEIAF</b> · SEAF-MT (Secretaria de Estado de Agricultura Familiar): dados da agricultura familiar do Estado<br>
+  &nbsp;&nbsp;• <b>SIRS</b> · FUNAC (Fundação Nova Chance): reintegração social de egressos do sistema prisional
 </p>
 
 ###
